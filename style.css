@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.summary {
+  text-align: center;
+}
+
+.summary h2 {
+  font-size: 18px;
+  color: #666;
+}
+
+#total {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+button {
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.expense-list {
+  margin-top: 15px;
+}
+
+.expense {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.expense-info strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.expense-info small {
+  color: #777;
+}
+
+.expense-right {
+  text-align: right;
+}
+
+.delete-btn {
+  margin-top: 5px;
+  padding: 6px 9px;
+  background: #e74c3c;
+  font-size: 12px;
+}
+
+#emptyMessage {
+  color: #777;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 500px) {
+  .expense {
+    align-items: flex-start;
+  }
+}
